@@ -3,80 +3,149 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Medicfond - Healthy Daily Task App</title>
-    <meta name="description" content="Transform your daily routine with Medicfond - the ultimate healthy daily task app that helps you build better habits and achieve your wellness goals.">
+    <title>Medicfond - Your Health Companion</title>
+    <meta name="description" content="Transform your daily routine with Medicfond - the ultimate health companion app for building sustainable healthy habits.">
     <link rel="stylesheet" href="styles.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body>
-    <!-- Navigation -->
-    <nav class="navbar">
+    <!-- Floating Navigation -->
+    <nav class="floating-nav">
         <div class="nav-container">
-            <div class="nav-logo">
-                <i class="fas fa-heartbeat"></i>
-                <span>Medicfond</span>
+            <div class="nav-brand">
+                <div class="brand-icon">
+                    <i class="fas fa-leaf"></i>
+                </div>
+                <span class="brand-text">Medicfond</span>
             </div>
-            <div class="nav-menu" id="nav-menu">
+            <div class="nav-links" id="nav-links">
                 <a href="#home" class="nav-link">Home</a>
                 <a href="#features" class="nav-link">Features</a>
-                <a href="#how-it-works" class="nav-link">How it Works</a>
-                <a href="#download" class="nav-link">Download</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#download" class="nav-link btn-download">Get App</a>
             </div>
-            <div class="nav-toggle" id="nav-toggle">
-                <span class="bar"></span>
-                <span class="bar"></span>
-                <span class="bar"></span>
+            <div class="menu-toggle" id="menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
             </div>
         </div>
     </nav>
 
-    <!-- Hero Section -->
-    <section id="home" class="hero">
+    <!-- Hero Section with Split Layout -->
+    <section id="home" class="hero-section">
+        <div class="hero-background">
+            <div class="floating-shapes">
+                <div class="shape shape-1"></div>
+                <div class="shape shape-2"></div>
+                <div class="shape shape-3"></div>
+                <div class="shape shape-4"></div>
+            </div>
+        </div>
+        
         <div class="hero-container">
-            <div class="hero-content">
+            <div class="hero-left">
+                <div class="hero-badge">
+                    <i class="fas fa-star"></i>
+                    <span>Your Health Journey Starts Here</span>
+                </div>
                 <h1 class="hero-title">
-                    Transform Your Daily Routine with
-                    <span class="highlight">Healthy Habits</span>
+                    Build <span class="gradient-text">Healthy Habits</span> 
+                    That Last a Lifetime
                 </h1>
-                <p class="hero-description">
-                    Medicfond helps you build sustainable healthy habits through personalized daily tasks, 
-                    progress tracking, and motivational support. Start your wellness journey today.
+                <p class="hero-subtitle">
+                    Medicfond empowers you to create sustainable wellness routines through 
+                    personalized daily tasks, smart tracking, and science-backed motivation.
                 </p>
-                <div class="hero-buttons">
+                <div class="hero-actions">
                     <a href="#download" class="btn btn-primary">
-                        <i class="fab fa-apple"></i>
-                        Download for iOS
+                        <span>Start Your Journey</span>
+                        <i class="fas fa-arrow-right"></i>
                     </a>
-                    <a href="#download" class="btn btn-secondary">
-                        <i class="fab fa-google-play"></i>
-                        Download for Android
-                    </a>
+                    <button class="btn btn-play">
+                        <i class="fas fa-play"></i>
+                        <span>Watch Demo</span>
+                    </button>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <div class="stat-number">50K+</div>
+                        <div class="stat-label">Active Users</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number">4.8★</div>
+                        <div class="stat-label">App Rating</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number">1M+</div>
+                        <div class="stat-label">Tasks Completed</div>
+                    </div>
                 </div>
             </div>
-            <div class="hero-image">
-                <div class="phone-mockup">
-                    <div class="phone-screen">
-                        <div class="app-interface">
-                            <div class="app-header">
-                                <div class="app-title">Medicfond</div>
-                                <div class="app-date">Today</div>
+            
+            <div class="hero-right">
+                <div class="phone-showcase">
+                    <div class="phone-frame">
+                        <div class="phone-screen">
+                            <div class="app-ui">
+                                <div class="app-header">
+                                    <div class="time">9:41</div>
+                                    <div class="status-bar">
+                                        <i class="fas fa-signal"></i>
+                                        <i class="fas fa-wifi"></i>
+                                        <i class="fas fa-battery-full"></i>
+                                    </div>
+                                </div>
+                                <div class="app-content">
+                                    <div class="welcome-text">Good Morning!</div>
+                                    <div class="progress-circle">
+                                        <svg viewBox="0 0 100 100">
+                                            <circle cx="50" cy="50" r="45" class="progress-bg"></circle>
+                                            <circle cx="50" cy="50" r="45" class="progress-fill" style="--progress: 75;"></circle>
+                                        </svg>
+                                        <div class="progress-content">
+                                            <div class="progress-number">75%</div>
+                                            <div class="progress-label">Today</div>
+                                        </div>
+                                    </div>
+                                    <div class="task-list">
+                                        <div class="task-item completed">
+                                            <i class="fas fa-check-circle"></i>
+                                            <span>Morning Exercise</span>
+                                        </div>
+                                        <div class="task-item completed">
+                                            <i class="fas fa-check-circle"></i>
+                                            <span>Drink 2L Water</span>
+                                        </div>
+                                        <div class="task-item">
+                                            <i class="far fa-circle"></i>
+                                            <span>Take Vitamins</span>
+                                        </div>
+                                        <div class="task-item">
+                                            <i class="far fa-circle"></i>
+                                            <span>Meditation 10min</span>
+                                        </div>
+                                    </div>
+                                </div>
                             </div>
-                            <div class="task-item completed">
-                                <i class="fas fa-check-circle"></i>
-                                <span>Morning Exercise</span>
-                            </div>
-                            <div class="task-item">
-                                <i class="far fa-circle"></i>
-                                <span>Drink 8 Glasses of Water</span>
-                            </div>
-                            <div class="task-item">
-                                <i class="far fa-circle"></i>
-                                <span>Take Vitamins</span>
-                            </div>
-                            <div class="progress-bar">
-                                <div class="progress-fill" style="width: 33%"></div>
-                            </div>
+                        </div>
+                    </div>
+                    <div class="floating-elements">
+                        <div class="floating-card card-1">
+                            <i class="fas fa-heart"></i>
+                            <span>Heart Rate</span>
+                            <div>72 BPM</div>
+                        </div>
+                        <div class="floating-card card-2">
+                            <i class="fas fa-trophy"></i>
+                            <span>Streak</span>
+                            <div>7 Days</div>
+                        </div>
+                        <div class="floating-card card-3">
+                            <i class="fas fa-fire"></i>
+                            <span>Calories</span>
+                            <div>2,150</div>
                         </div>
                     </div>
                 </div>
@@ -84,87 +153,176 @@
         </div>
     </section>
 
-    <!-- Features Section -->
-    <section id="features" class="features">
+    <!-- Features Grid -->
+    <section class="features-section">
         <div class="container">
             <div class="section-header">
-                <h2>Why Choose Medicfond?</h2>
-                <p>Discover the features that make Medicfond the perfect companion for your health journey</p>
+                <div class="section-badge">Features</div>
+                <h2 class="section-title">Everything You Need for Wellness</h2>
+                <p class="section-subtitle">Discover powerful tools designed to help you build and maintain healthy habits effortlessly.</p>
             </div>
+            
             <div class="features-grid">
-                <div class="feature-card">
-                    <div class="feature-icon">
-                        <i class="fas fa-tasks"></i>
+                <div class="feature-card large">
+                    <div class="feature-visual">
+                        <div class="feature-icon">
+                            <i class="fas fa-brain"></i>
+                        </div>
                     </div>
-                    <h3>Personalized Daily Tasks</h3>
-                    <p>Get customized daily health tasks based on your goals, preferences, and current health status.</p>
+                    <div class="feature-content">
+                        <h3>Smart Habit Tracking</h3>
+                        <p>AI-powered insights help you understand your patterns and optimize your routines for maximum effectiveness.</p>
+                        <a href="#" class="feature-link">Learn more <i class="fas fa-arrow-right"></i></a>
+                    </div>
                 </div>
+                
                 <div class="feature-card">
                     <div class="feature-icon">
                         <i class="fas fa-chart-line"></i>
                     </div>
-                    <h3>Progress Tracking</h3>
-                    <p>Monitor your health journey with detailed analytics, progress charts, and achievement milestones.</p>
+                    <h3>Progress Analytics</h3>
+                    <p>Beautiful charts and insights to track your wellness journey.</p>
                 </div>
+                
                 <div class="feature-card">
                     <div class="feature-icon">
                         <i class="fas fa-bell"></i>
                     </div>
                     <h3>Smart Reminders</h3>
-                    <p>Never miss a health task with intelligent notifications and gentle reminders throughout the day.</p>
+                    <p>Gentle nudges at the perfect moments to keep you on track.</p>
                 </div>
+                
                 <div class="feature-card">
                     <div class="feature-icon">
                         <i class="fas fa-users"></i>
                     </div>
                     <h3>Community Support</h3>
-                    <p>Connect with like-minded individuals, share achievements, and get motivated by the community.</p>
+                    <p>Connect with like-minded people on similar wellness journeys.</p>
                 </div>
+                
                 <div class="feature-card">
                     <div class="feature-icon">
                         <i class="fas fa-shield-alt"></i>
                     </div>
                     <h3>Privacy First</h3>
-                    <p>Your health data is secure and private. We use industry-standard encryption to protect your information.</p>
+                    <p>Your health data stays secure with military-grade encryption.</p>
                 </div>
-                <div class="feature-card">
-                    <div class="feature-icon">
-                        <i class="fas fa-sync-alt"></i>
+                
+                <div class="feature-card large">
+                    <div class="feature-visual">
+                        <div class="feature-icon">
+                            <i class="fas fa-sync-alt"></i>
+                        </div>
                     </div>
-                    <h3>Seamless Sync</h3>
-                    <p>Access your health data across all devices with automatic cloud synchronization.</p>
+                    <div class="feature-content">
+                        <h3>Seamless Sync</h3>
+                        <p>Access your health data across all devices with real-time synchronization and cloud backup.</p>
+                        <a href="#" class="feature-link">Learn more <i class="fas fa-arrow-right"></i></a>
+                    </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- How It Works Section -->
-    <section id="how-it-works" class="how-it-works">
+    <!-- How It Works -->
+    <section class="process-section">
         <div class="container">
             <div class="section-header">
-                <h2>How It Works</h2>
-                <p>Get started with Medicfond in three simple steps</p>
+                <div class="section-badge">Process</div>
+                <h2 class="section-title">Start Your Journey in 3 Steps</h2>
             </div>
-            <div class="steps-container">
-                <div class="step">
-                    <div class="step-number">1</div>
+            
+            <div class="process-timeline">
+                <div class="process-step">
+                    <div class="step-number">01</div>
                     <div class="step-content">
-                        <h3>Download & Sign Up</h3>
-                        <p>Download the app from your device's app store and create your personalized account in minutes.</p>
+                        <h3>Download & Setup</h3>
+                        <p>Get the app and complete our personalized onboarding to tailor your experience.</p>
+                    </div>
+                    <div class="step-visual">
+                        <i class="fas fa-download"></i>
                     </div>
                 </div>
-                <div class="step">
-                    <div class="step-number">2</div>
+                
+                <div class="process-step">
+                    <div class="step-number">02</div>
                     <div class="step-content">
                         <h3>Set Your Goals</h3>
-                        <p>Tell us about your health goals and preferences to receive customized daily tasks and recommendations.</p>
+                        <p>Define your wellness objectives and let our AI create a customized plan just for you.</p>
+                    </div>
+                    <div class="step-visual">
+                        <i class="fas fa-target"></i>
                     </div>
                 </div>
-                <div class="step">
-                    <div class="step-number">3</div>
+                
+                <div class="process-step">
+                    <div class="step-number">03</div>
                     <div class="step-content">
                         <h3>Track & Improve</h3>
-                        <p>Complete daily tasks, track your progress, and watch your health improve day by day.</p>
+                        <p>Complete daily tasks, monitor progress, and watch your health transform day by day.</p>
+                    </div>
+                    <div class="step-visual">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-content">
+                    <div class="section-badge">About Medicfond</div>
+                    <h2 class="section-title">Your Partner in Wellness</h2>
+                    <p class="about-text">
+                        At Medicfond, we believe that small, consistent actions lead to transformative results. 
+                        Our app combines cutting-edge technology with proven wellness principles to help you 
+                        build lasting healthy habits.
+                    </p>
+                    <p class="about-text">
+                        Whether you're just starting your wellness journey or looking to optimize your existing 
+                        routines, Medicfond provides the tools, insights, and motivation you need to succeed.
+                    </p>
+                    <div class="about-features">
+                        <div class="about-feature">
+                            <i class="fas fa-check"></i>
+                            <span>Evidence-based approach</span>
+                        </div>
+                        <div class="about-feature">
+                            <i class="fas fa-check"></i>
+                            <span>Personalized recommendations</span>
+                        </div>
+                        <div class="about-feature">
+                            <i class="fas fa-check"></i>
+                            <span>Expert-designed content</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-visual">
+                    <div class="stats-cards">
+                        <div class="stats-card">
+                            <div class="stats-icon">
+                                <i class="fas fa-users"></i>
+                            </div>
+                            <div class="stats-number">50K+</div>
+                            <div class="stats-label">Happy Users</div>
+                        </div>
+                        <div class="stats-card">
+                            <div class="stats-icon">
+                                <i class="fas fa-tasks"></i>
+                            </div>
+                            <div class="stats-number">1M+</div>
+                            <div class="stats-label">Tasks Completed</div>
+                        </div>
+                        <div class="stats-card">
+                            <div class="stats-icon">
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <div class="stats-number">4.8</div>
+                            <div class="stats-label">App Rating</div>
+                        </div>
                     </div>
                 </div>
             </div>
@@ -172,26 +330,37 @@
     </section>
 
     <!-- Download Section -->
-    <section id="download" class="download">
+    <section id="download" class="download-section">
         <div class="container">
             <div class="download-content">
-                <h2>Ready to Start Your Health Journey?</h2>
-                <p>Download Medicfond today and take the first step towards a healthier, happier you.</p>
+                <div class="section-header">
+                    <h2 class="section-title">Ready to Transform Your Health?</h2>
+                    <p class="section-subtitle">Join thousands of users who have already started their wellness journey with Medicfond.</p>
+                </div>
+                
                 <div class="download-buttons">
                     <a href="#" class="download-btn">
-                        <i class="fab fa-apple"></i>
-                        <div class="download-text">
-                            <span class="download-label">Download on the</span>
-                            <span class="download-platform">App Store</span>
+                        <div class="btn-icon">
+                            <i class="fab fa-apple"></i>
+                        </div>
+                        <div class="btn-text">
+                            <span class="btn-label">Download on the</span>
+                            <span class="btn-store">App Store</span>
                         </div>
                     </a>
                     <a href="#" class="download-btn">
-                        <i class="fab fa-google-play"></i>
-                        <div class="download-text">
-                            <span class="download-label">Get it on</span>
-                            <span class="download-platform">Google Play</span>
+                        <div class="btn-icon">
+                            <i class="fab fa-google-play"></i>
+                        </div>
+                        <div class="btn-text">
+                            <span class="btn-label">Get it on</span>
+                            <span class="btn-store">Google Play</span>
                         </div>
                     </a>
+                </div>
+                
+                <div class="download-preview">
+                    <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCIgdmlld0JveD0iMCAwIDQwMCAzMDAiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxyZWN0IHdpZHRoPSI0MDAiIGhlaWdodD0iMzAwIiBmaWxsPSIjZjBmOWZmIi8+CjxjaXJjbGUgY3g9IjIwMCIgY3k9IjE1MCIgcj0iNDAiIGZpbGw9IiMxMGI5ODEiLz4KPHR5cGUgZmFtaWx5PSJJbnRlciIgZm9udC1zaXplPSIxNCIgZmlsbD0iIzM3NDE1MSI+CjxyZWN0IHg9IjE2MCIgeT0iMjEwIiB3aWR0aD0iODAiIGhlaWdodD0iNCIgZmlsbD0iIzEwYjk4MSIvPgo8L3N2Zz4K" alt="App Preview" class="preview-image">
                 </div>
             </div>
         </div>
@@ -201,36 +370,66 @@
     <footer class="footer">
         <div class="container">
             <div class="footer-content">
-                <div class="footer-section">
-                    <div class="footer-logo">
-                        <i class="fas fa-heartbeat"></i>
-                        <span>Medicfond</span>
+                <div class="footer-brand">
+                    <div class="brand-logo">
+                        <div class="brand-icon">
+                            <i class="fas fa-leaf"></i>
+                        </div>
+                        <span class="brand-text">Medicfond</span>
                     </div>
-                    <p>Transform your daily routine with healthy habits. Start your wellness journey today.</p>
-                </div>
-                <div class="footer-section">
-                    <h4>Company</h4>
-                    <p><strong>ASTRAKHAN LLC</strong></p>
-                    <p>Armenia, YEREVAN, CENTER</p>
-                    <p>Khorenatsi, 58, 0018</p>
-                </div>
-                <div class="footer-section">
-                    <h4>Contact</h4>
-                    <p><i class="fas fa-envelope"></i> info@medicfond.com</p>
-                    <p><i class="fas fa-globe"></i> medicfond.com</p>
-                </div>
-                <div class="footer-section">
-                    <h4>Follow Us</h4>
+                    <p class="brand-description">
+                        Empowering your wellness journey with intelligent habit tracking and personalized health insights.
+                    </p>
                     <div class="social-links">
-                        <a href="#"><i class="fab fa-facebook"></i></a>
-                        <a href="#"><i class="fab fa-twitter"></i></a>
-                        <a href="#"><i class="fab fa-instagram"></i></a>
-                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-facebook"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <div class="link-group">
+                        <h4>Product</h4>
+                        <a href="#">Features</a>
+                        <a href="#">Pricing</a>
+                        <a href="#">Updates</a>
+                        <a href="#">Beta</a>
+                    </div>
+                    <div class="link-group">
+                        <h4>Company</h4>
+                        <a href="#">About</a>
+                        <a href="#">Blog</a>
+                        <a href="#">Careers</a>
+                        <a href="#">Press</a>
+                    </div>
+                    <div class="link-group">
+                        <h4>Support</h4>
+                        <a href="#">Help Center</a>
+                        <a href="#">Contact</a>
+                        <a href="#">Privacy</a>
+                        <a href="#">Terms</a>
                     </div>
                 </div>
             </div>
+            
             <div class="footer-bottom">
-                <p>&copy; 2024 Medicfond. All rights reserved.</p>
+                <div class="company-info">
+                    <p><strong>ASTRAKHAN LLC</strong></p>
+                    <p>Armenia, YEREVAN, CENTER, Khorenatsi, 58, 0018</p>
+                    <p>Email: info@medicfond.com | Website: medicfond.com</p>
+                </div>
+                <div class="copyright">
+                    <p>&copy; 2024 Medicfond. All rights reserved.</p>
+                </div>
             </div>
         </div>
     </footer>
